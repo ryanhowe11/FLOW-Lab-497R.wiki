@@ -14,4 +14,7 @@ Free-stream Velocity, V<sub>$$\infty$$</sub>: The velocity of the fluid upstream
 Reynolds Number, _Re_: The ratio of Inertial and Viscous forces acting on a fluid.  
 Mach Number, _M_: The ratio of the speed of an object and the speed of sound for the surrounding conditions.  
 Kutta Condition: The flow around the trailing edge must leave smoothly.  
-Coefficient of Drag (3D), C<sub>d</sub>:
+Coefficient of Drag (3D), C<sub>d</sub>:  
+Coefficient of Lift (3D), C<sub>l</sub>:  
+Coefficient of Moment (3D), C<sub>m</sub>:  
+Wing mean aerodynamic chord, <span style="text-decoration:c">SIGNAL_ACTIVE_LOW</span>:  
