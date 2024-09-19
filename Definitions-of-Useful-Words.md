@@ -17,4 +17,12 @@ Kutta Condition: The flow around the trailing edge must leave smoothly.
 Coefficient of Drag (3D), C<sub>d</sub>:  
 Coefficient of Lift (3D), C<sub>l</sub>:  
 Coefficient of Moment (3D), C<sub>m</sub>:  
-Wing mean aerodynamic chord, <span style="text-decoration: overline;">c</span>:  
+Wing mean aerodynamic chord, c̅:  
+Wing span, b:  
+Wing Dihedral, φ:  
+Wing Twist, θ:  
+Wing Sweep, Λ:  
+Wing Aspect Ratio:  
+Tail Volume Ratios (horizontal and vertical):  
+Inviscid Span Efficiency, 𝑒:  
+Airframe Stability Derivatives:  
