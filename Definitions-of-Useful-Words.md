@@ -17,12 +17,17 @@ Kutta Condition: The flow around the trailing edge must leave smoothly.
 Coefficient of Drag (3D), C<sub>d</sub>:  
 Coefficient of Lift (3D), C<sub>l</sub>:  
 Coefficient of Moment (3D), C<sub>m</sub>:  
-Wing mean aerodynamic chord, c̅:  
-Wing span, b:  
-Wing Dihedral, φ:  
-Wing Twist, θ:  
-Wing Sweep, Λ:  
-Wing Aspect Ratio:  
-Tail Volume Ratios (horizontal and vertical):  
+Root Chord, c<sub>r</sub>: The length of the chord at the base of the wing.  
+Tip Chord, c<sub>t</sub>: The root of the chord at the tip of the wing.  
+Wing mean aerodynamic chord, c̅:  The reference area divided by the span. 
+Wing span, b: The planar projection of the lateral extent of the wing. Unlike length this doesn't account for vertical portions of winglets.  
+Reference Area, S<sub>ref</sub>: this is the area we are typically interested in and is the flat projected area that scales with the wing. Primarily used for normalization.  
+Wing Dihedral, φ: Rotation angle is the angle that the tips of the wing make compared to a level wing from a frontal view, doesn't necessarily have to be consistent through the whole thing.  
+Wing Twist, θ: Is the rotation of the airfoil about the quarter chord  
+Wing Sweep, Λ: Is a shear angle, usually measured from the quarter chord line from horizontal looking at a planar projection from above.  
+Wing Aspect Ratio: The span squared divided by the reference area.  
+Tail Volume Ratios (horizontal and vertical):   
 Inviscid Span Efficiency, 𝑒:  
 Airframe Stability Derivatives:  
+Wake vortex: At the tips of the wings the higher pressure on the upper airfoil and the lower pressure underneath creates a vortex at the tip of the wing.  
+Induced Drag: The drag created by lift as energy is left behind in wake vortex's as a result of lift. 
