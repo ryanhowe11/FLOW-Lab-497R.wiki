@@ -2,7 +2,7 @@ Circulation: A concept that measures the rotation of the flow.
 Irrotational Flow Field: A condition where the upstream flow is irrotational and the flow field is inviscid.    
 Coefficient of Drag (2D), C<sub>d</sub>: A dimensionless number used to quantify the drag experienced by an object moving through a fluid.  
 Coefficient of Lift (2D), C<sub>l</sub>: A dimensionless number used to quantify the Lift experienced by an object moving through a fluid.  
-Coefficient of Moment (2D), C<sub>m</sub>: A dimensionless number in aerodynamics describing the moment created by an object  
+Coefficient of Moment (2D), C<sub>m</sub>: A dimensionless number in aerodynamics describing the moment created by an object.  
 Angle of Attack, $$\alpha$$:The angle between the chord of an airfoil and the direction of fluid flow relative to it.  
 Airfoil Polar: A graphical representation that shows the relationship between the lift and drag coefficients graphically.  
 Lift Curve Slope: A measure for an airfoil on how the lift coefficient changes with the angle of attack.   
@@ -23,7 +23,7 @@ Wing mean aerodynamic chord, c̅:  The reference area divided by the span.
 Wing span, b: The planar projection of the lateral extent of the wing. Unlike length this doesn't account for vertical portions of winglets.  
 Reference Area, S<sub>ref</sub>: this is the area we are typically interested in and is the flat projected area that scales with the wing. Primarily used for normalization.  
 Wing Dihedral, φ: Rotation angle is the angle that the tips of the wing make compared to a level wing from a frontal view, doesn't necessarily have to be consistent through the whole thing.  
-Wing Twist, θ: Is the rotation of the airfoil about the quarter chord  
+Wing Twist, θ: Is the rotation of the airfoil about the quarter chord.  
 Wing Sweep, Λ: Is a shear angle, usually measured from the quarter chord line from horizontal looking at a planar projection from above.  
 Wing Aspect Ratio: The span squared divided by the reference area.  
 Tail Volume Ratios (horizontal and vertical): Measure the stability and control provided to the aircraft from each of the tail moments by using the area of each tail component and its positional relationship to the wing and center of gravity. The horizontal tail volume ratio indicates how resistant to pitching moments to maintain the desired pitch attitude the aircraft is. The vertical tail volume ratio indicates the aircrafts ability to counteract yawing moments and maintain the desired yawing attitude.  
